@@ -1,0 +1,1 @@
+from db_config import SessionLocal  # Updated import to fetch SessionLocal from db_config
